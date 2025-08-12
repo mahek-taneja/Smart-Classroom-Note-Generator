@@ -1,0 +1,8 @@
+streamlit
+whisper
+openai
+pydub
+numpy
+pandas
+pytest
+python-dotenv

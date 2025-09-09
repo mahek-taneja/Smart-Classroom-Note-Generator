@@ -1,8 +1,11 @@
 streamlit
 whisper
-openai
+torch
+spacy
+transformers
+yt-dlp
 pydub
 numpy
 pandas
-pytest
 python-dotenv
+pytest
